@@ -1,0 +1,56 @@
+{
+  "name": "aoexl-mcp",
+  "version": "0.2.4",
+  "description": "Aoexl MCP connector for Claude Desktop, Cursor, and other MCP clients.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "bin": {
+    "aoexl-mcp": "./bin/aoexl-mcp.cjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "server.json",
+    "smithery.yaml"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://aoexl.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rails2track/aoexl-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rails2track/aoexl-mcp/issues"
+  },
+  "mcpName": "io.github.rails2track/aoexl-sign",
+  "keywords": [
+    "aoexl",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "esignature",
+    "pdf-signing"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "package:check": "npm pack --dry-run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "agents": "^0.11.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260418.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.83.0"
+  }
+}

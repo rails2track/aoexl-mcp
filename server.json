@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rails2track/aoexl-sign",
+  "title": "Aoexl Sign",
+  "description": "Create signing requests, check status, send reminders, and manage templates in Aoexl — the hosted PDF signing platform.",
+  "homepage": "https://aoexl.com",
+  "repository": {
+    "url": "https://github.com/rails2track/aoexl-mcp",
+    "source": "github"
+  },
+  "version": "0.2.4",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aoexl.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer your Aoexl API key from Settings → MCP API Keys.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "aoexl-mcp",
+      "version": "0.2.4",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

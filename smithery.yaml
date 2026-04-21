@@ -1,0 +1,19 @@
+startCommand:
+  type: stdio
+  command: npx
+  args:
+    - -y
+    - aoexl-mcp
+  env:
+    AOEXL_API_KEY: "{{config.apiKey}}"
+
+configSchema:
+  type: object
+  required:
+    - apiKey
+  properties:
+    apiKey:
+      type: string
+      title: Aoexl API Key
+      description: Generate this in Aoexl Settings → MCP API Keys.
+      x-secret: true
